@@ -18,7 +18,8 @@ export async function connectToDatabase() {
   try {
     await client.connect();
     console.log("MongoDB connected successfully");
-    db = client.db("mydormie");
+    // Use 'test' database where the data was actually saved
+    db = client.db("test");
     return db;
   } catch (error) {
     console.error("MongoDB connection failed:", error.message);

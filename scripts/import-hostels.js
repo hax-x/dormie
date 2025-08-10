@@ -4,9 +4,9 @@ const path = require('path');
 
 // University mapping for easy reference
 const UNIVERSITY_MAP = {
-  'NUST': '68951bb0417f65dfb8d78b2b', // National University of Sciences & Technology
-  'COMSATS': '68951bb0417f65dfb8d78b2d',
-  'Iqra': '68951bb0417f65dfb8d78b2c' // Iqra University
+  'NUST': '6898883fed465d6f4f9cd130', // National University of Sciences & Technology
+  'COMSATS': '68988840ed465d6f4f9cd132',
+  'Iqra': '6898883fed465d6f4f9cd131' // Iqra University
 };
 
 // Function to parse CSV data
